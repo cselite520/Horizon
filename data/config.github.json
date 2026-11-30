@@ -1,17 +1,18 @@
 {
   "ai": {
-    "provider": "gemini",
-    "model": "gemini-3.6-flash",
-    "api_key_env": "GOOGLE_API_KEY",
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "base_url": "https://api.deepseek.com",
+    "api_key_env": "DEEPSEEK_API_KEY",
     "temperature": 0.3,
     "max_tokens": 8192,
-    "throttle_sec": 30,
+    "throttle_sec": 1,
     "languages": [
       "zh",
       "en"
     ],
-    "analysis_concurrency": 1,
-    "enrichment_concurrency": 1
+    "analysis_concurrency": 5,
+    "enrichment_concurrency": 5
   },
   "processing": {
     "profiles_dir": "profiles",
