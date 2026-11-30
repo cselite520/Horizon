@@ -209,5 +209,19 @@
       }
     },
     "headers": ""
+  },
+  "email": {
+    "enabled": true,
+    "imap_server": "imap.gmail.com",
+    "imap_port": 993,
+    "imap_enabled": false,
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 465,
+    "smtp_username": "cselite520@gmail.com",
+    "email_address": "cselite520@gmail.com",
+    "password_env": "EMAIL_PASSWORD",
+    "sender_name": "Horizon Daily",
+    "subscribe_keyword": "SUBSCRIBE",
+    "unsubscribe_keyword": "UNSUBSCRIBE"
   }
 }
